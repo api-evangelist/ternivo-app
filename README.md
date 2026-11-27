@@ -1,4 +1,4 @@
-# ternivo-app
+# Ternivo
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ternivo-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ternivo.app/
+Ternivo is a travel‑planning platform that consolidates reservations, itineraries, documents and real‑time travel updates into a single private trip hub. Users can import bookings, share trips with scoped access, receive alerts on flight changes, and manage travel details offline. The service emphasizes privacy‑by‑design, never selling personal data, and offers both web and iPhone app experiences.
+
+**Areas:** Travel · Platform · Privacy · TripManagement · Mobile
+
+## Ternivo on APIs.io
+
+Everything profiled for Ternivo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ternivo-app/](https://apis.io/providers/ternivo-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Ternivo API](https://apis.io/apis/ternivo-app/ternivo-api/) — Travel planning API documented at the developer portal.
+- [Ternivo API](https://apis.io/apis/ternivo-app/ternivo-app-api/) — Ternivo API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostFunctionsV1ConnectPostsRequest](https://apis.io/schemas/ternivo-app/ternivo-app-post-functions-v1-connect-posts-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ternivo App Context](https://apis.io/jsonld/ternivo-app/ternivo-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ternivo API Rules](https://apis.io/rules/ternivo-app/ternivo-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ternivo Domain Security](https://apis.io/security/ternivo-app/ternivo-app-domain-security/)
+- [Ternivo Vulnerability Disclosure](https://apis.io/security/ternivo-app/ternivo-app-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ternivo.app/)
+- [Documentation](https://ternivo.app/guides/travel-app-for-complex-trips)
+- [Sign up](https://ternivo.app/signup)
+- [Support](https://ternivo.app/support)
+- [Security](https://ternivo.app/security)
+- [Terms of service](https://ternivo.app/terms)
+- [Privacy policy](https://ternivo.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.3** — developing · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 46.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 27.7 |
+
+**Agent readiness 20.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ternivo-app/](https://apis.io/providers/ternivo-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ternivo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ternivo-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
